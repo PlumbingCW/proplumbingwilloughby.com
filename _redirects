@@ -1,0 +1,2 @@
+# Cloudflare Pages resolves directory index files and trailing slashes natively.
+# Intentionally empty: add only real 301s for moved URLs.
