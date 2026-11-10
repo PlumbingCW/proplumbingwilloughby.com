@@ -355,3 +355,10 @@ body{padding-bottom:70px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .faq-a,.mob-drawer{transition:none}}
 @media print{.topbar,.sticky-cta,.float-call,.mapsec,.mob-drawer,.mob-overlay{display:none}}
+.nbhd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.nbhd-chip{display:block;padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none}
+.nbhd-chip:hover{background:var(--soft)}
+.nbhd-chip b{display:block;font-family:var(--f-disp);font-size:21px;color:var(--rose)}
+.nbhd-chip span{font-size:14px;color:var(--gray)}
+@media(max-width:900px){.nbhd-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.nbhd-grid{grid-template-columns:1fr}}
